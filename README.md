@@ -41,4 +41,4 @@ Request Body:
 GET /<short_code>
 
 ## Developer
-Sreyon
+srinivas
